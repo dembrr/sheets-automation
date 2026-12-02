@@ -18,7 +18,7 @@ Sending personalised emails and invoice reminders from a spreadsheet takes time 
 2. Paste `src/Code.js` into the existing script file. Create a second script file named `lib` and paste in `src/lib.js`.
 3. In **Project Settings**, enable **Show "appsscript.json" manifest file in editor**. Replace the manifest with `src/appsscript.json` and save.
 4. Reload the sheet and choose **Mailer → Create demo sheets**. Grant the requested access when prompted. This action overwrites **Recipients**, **Template**, and **Log** if they already exist.
-5. Choose **Mailer → Send pending emails**. The first demo recipient is the account running the setup. The other demo addresses include placeholders and an intentionally invalid address.
+5. Choose **Mailer → Send pending emails**. All demo emails go to the account running the setup (the other rows use `+alias` addresses of the same inbox). One row has an intentionally invalid address to show error handling, one is marked `SKIP`.
 
 Edit the subject and body on **Template**. Use placeholders such as `{{name}}`, `{{company}}`, `{{amount}}`, and `{{due_date}}`. In **Recipients**, leave `status` empty to queue a row, or set it to `SKIP` to leave it out. For attachments, put comma-separated Drive file IDs in `attachment_ids`. The account sending the mail needs access to those files. Use plain displayed amounts such as `1200.50` so the report can total them.
 
